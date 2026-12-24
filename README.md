@@ -10,8 +10,8 @@ Node.js 18+ and MongoDB are required.
    private `ADMIN_KEY`. SMTP settings are optional; without them, enquiries are still
    saved but no email notification is sent.
 3. Run `npm run dev` and open <http://localhost:5173>.
-4. For a local production run, use `npm run build`, then `npm start`. The Express
-   server serves the built client and API from the same origin.
+4. `npm start` starts the API only. The client is built separately for Vercel;
+   locally, `npm run dev` starts both the Vite client and Express API.
 
 ## Deploying to Render and Vercel
 
@@ -50,8 +50,7 @@ Production environment variable in Vercel:
 Set this variable before deploying, or redeploy after changing it. It is included
 in the built browser app, so it must contain only the public API URL, never a secret.
 
-The local `npm run dev` command continues to use the Vite proxy to the local
-Express server; local production uses Express to serve the built client and API.
+The local `npm run dev` command uses the Vite proxy to the local Express API.
 
 ## Project structure
 
