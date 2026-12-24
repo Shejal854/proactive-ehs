@@ -2,6 +2,8 @@ import { useState } from 'react';
 import PageBanner from '../components/PageBanner.jsx';
 import { services } from '../data/services.js';
 
+const apiBaseUrl = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
+
 export default function ContactPage() {
   const [status, setStatus] = useState('');
   const [busy, setBusy] = useState(false);
@@ -13,7 +15,7 @@ export default function ContactPage() {
     setStatus('');
 
     try {
-      const response = await fetch('/api/enquiries', {
+      const response = await fetch(`${apiBaseUrl}/api/enquiries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(Object.fromEntries(new FormData(form)))
