@@ -45,17 +45,16 @@ export default function AboutPage() {
             <span className="leader-initials" aria-hidden="true">VK</span>
             <div className="leader-info">
               <h3>Vikash Kumar</h3>
-              <p>Chief Consultant</p>
-              <a href="tel:+919717379358">+91 97173 79358</a>
-              <a href="mailto:vikash@proactiveehs.com">vikash@proactiveehs.com</a>
+              <p className="leader-role">Chief Consultant</p>
+              <a className="leader-phone" href="tel:+919717379358"><span>Phone</span>+91 97173 79358</a>
             </div>
           </article>
           <article className="leader-card">
             <span className="leader-initials" aria-hidden="true">MP</span>
             <div className="leader-info">
               <h3>Mahesh Prasad</h3>
-              <p>Proactive EHS Solutions</p>
-              <a href="tel:+917355657948">+91 73556 57948</a>
+              <p className="leader-role">Proprietor</p>
+              <a className="leader-phone" href="tel:+917355657948"><span>Phone</span>+91 73556 57948</a>
             </div>
           </article>
         </div>

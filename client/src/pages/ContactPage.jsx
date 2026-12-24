@@ -44,9 +44,11 @@ export default function ContactPage() {
           <h2>Proactive EHS Solutions</h2>
           <h3>Vikash Kumar</h3><p>Chief Consultant</p>
           <p><a href="tel:+919717379358">+91 97173 79358</a></p>
-          <p><a href="mailto:vikash@proactiveehs.com">vikash@proactiveehs.com</a></p>
           <h3>Mahesh Prasad</h3>
+          <p>Proprietor</p>
           <p><a href="tel:+917355657948">+91 73556 57948</a></p>
+          <h3>Registered Office</h3>
+          <p>Flat-A85, Sai Park Apartment, Sec-87, Faridabad, Haryana - 122505.</p>
         </div>
         <form onSubmit={send}>
           <h2>Request a Service Consultation</h2>

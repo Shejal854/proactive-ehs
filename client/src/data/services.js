@@ -45,6 +45,15 @@ export const services = [
     title: 'Empowering people through knowledge and competency',
     intro: 'Customized EHS training for employees, supervisors, managers, contractors and emergency response personnel.',
     sections: ['6']
+  },
+  {
+    slug: 'soft-support-services',
+    name: 'Soft & Support Services',
+    summary: 'Housekeeping, security, horticulture and pest control',
+    image: 'soft-support',
+    title: 'Reliable soft and support services for a safer workplace',
+    intro: 'Operational support services that help maintain clean, secure, healthy and well-managed workplace environments.',
+    sections: ['8']
   }
 ];
 

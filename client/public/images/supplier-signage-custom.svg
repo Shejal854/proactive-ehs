@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title">
+  <title id="title">Industrial safety signage and visual management</title>
+  <rect width="800" height="450" fill="#eef3f2"/>
+  <rect x="0" y="0" width="800" height="28" fill="#173b6b"/>
+  <rect x="58" y="82" width="684" height="284" rx="12" fill="#ffffff" stroke="#d8e2df"/>
+  <rect x="58" y="82" width="684" height="62" rx="12" fill="#1f7a4d"/>
+  <rect x="58" y="132" width="684" height="12" fill="#1f7a4d"/>
+  <text x="400" y="121" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="700">WORKPLACE SAFETY</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g>
+      <rect x="92" y="176" width="142" height="150" rx="8" fill="#f4f7fb" stroke="#b8c7c2"/>
+      <circle cx="163" cy="225" r="38" fill="#ffffff" stroke="#173b6b" stroke-width="7"/>
+      <path d="M163 201v48M139 225h48" stroke="#173b6b" stroke-width="8"/>
+      <text x="163" y="293" fill="#173b6b" font-size="18" font-weight="700">PPE REQUIRED</text>
+    </g>
+    <g>
+      <rect x="253" y="176" width="142" height="150" rx="8" fill="#f4f7fb" stroke="#b8c7c2"/>
+      <rect x="287" y="198" width="74" height="74" rx="37" fill="#1f7a4d"/>
+      <path d="M300 235l24 24 34-39" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="324" y="293" fill="#173b6b" font-size="18" font-weight="700">SAFER WORKPLACE</text>
+    </g>
+    <g>
+      <rect x="414" y="176" width="142" height="150" rx="8" fill="#f4f7fb" stroke="#b8c7c2"/>
+      <path d="M485 194l58 102H427z" fill="#f2a900" stroke="#173b6b" stroke-width="5"/>
+      <text x="485" y="257" text-anchor="middle" fill="#173b6b" font-size="44" font-weight="700">!</text>
+      <text x="485" y="293" fill="#173b6b" font-size="18" font-weight="700">CAUTION</text>
+    </g>
+    <g>
+      <rect x="575" y="176" width="142" height="150" rx="8" fill="#f4f7fb" stroke="#b8c7c2"/>
+      <rect x="611" y="194" width="70" height="82" rx="5" fill="#173b6b"/>
+      <path d="M646 210v50M621 235h50" stroke="#ffffff" stroke-width="8"/>
+      <text x="646" y="293" fill="#173b6b" font-size="18" font-weight="700">FIRST AID</text>
+    </g>
+  </g>
+</svg>

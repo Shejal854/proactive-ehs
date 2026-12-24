@@ -18,11 +18,10 @@ export default function SiteLayout({ children }) {
               {services.map(service => (
                 <Link key={service.slug} to={`/${service.slug}`}>{service.name}</Link>
               ))}
-              <Link to="/chemicals">Chemicals & Spare Parts</Link>
+              <Link to="/chemicals">Supplier of</Link>
             </div>
           </div>
           <NavLink to="/industries">Industries</NavLink>
-          <NavLink to="/approach">Our Approach</NavLink>
           <NavLink to="/contact">Contact</NavLink>
         </nav>
         <Link className="btn head" to="/contact">Request a consultation</Link>
@@ -34,7 +33,7 @@ export default function SiteLayout({ children }) {
           <Link to="/" className="footer-wordmark">Proactive EHS Solutions</Link>
           <div className="footer-contact">
             <a href="tel:+919717379358">+91 97173 79358</a>
-            <a href="mailto:vikash@proactiveehs.com">vikash@proactiveehs.com</a>
+            <address className="footer-address">Flat-A85, Sai Park Apartment, Sec-87, Faridabad, Haryana - 122505.</address>
           </div>
           <p className="footer-copyright">© {new Date().getFullYear()} Proactive EHS Solutions</p>
         </div>
