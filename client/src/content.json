@@ -1,0 +1,187 @@
+{
+ "2.1": [
+  "Environmental Regulatory Compliance",
+  [
+   "Environmental legal compliance assessments.",
+   "Identification of applicable environmental laws and regulations.",
+   "Effluent Treatment Plant (ETP) Operation & Maintenance",
+   "Sewage Treatment Plant (STP) Operation & Maintenance",
+   "Ultrafiltration & RO Operation & Maintenance",
+   "AMC for ETP/STP/RO Operations",
+   "Chemical & Spare parts suppliers"
+  ]
+ ],
+ "2.2": [
+  "Waste Management & Regulatory Compliance",
+  [
+   "Waste manifest and disposal documentation.",
+   "Authorized recycler and disposal vendor verification.",
+   "Waste handling and storage SOP development.",
+   "Waste management training.",
+   "Waste compliance audits.",
+   "Statutory waste return preparation support.",
+   "Environmental awareness campaigns."
+  ]
+ ],
+ "3.1": [
+  "Workplace Safety Audits",
+  [
+   "Workplace safety audits.",
+   "Manufacturing facility safety inspections.",
+   "Laboratory safety audits.",
+   "Warehouse and logistics safety audits.",
+   "Office workplace safety assessments.",
+   "Contractor safety audits.",
+   "Machine safety assessments.",
+   "Electrical safety inspections.",
+   "Material handling safety assessments.",
+   "Working at height safety audits.",
+   "Chemical handling and storage inspections.",
+   "PPE compliance assessments.",
+   "Safety housekeeping audits."
+  ]
+ ],
+ "3.2": [
+  "Hazard Identification & Risk Assessment (HIRA)",
+  [
+   "Hazard Identification and Risk Assessment (HIRA).",
+   "Job Safety Analysis (JSA).",
+   "Job Hazard Analysis (JHA).",
+   "Task-based risk assessments.",
+   "Risk register development.",
+   "Hierarchy of controls implementation."
+  ]
+ ],
+ "3.3": [
+  "EHS Management System Development",
+  [
+   "ISO 45001: Occupational Health and Safety Management Systems.",
+   "ISO 14001: Environmental Management Systems.",
+   "Initial gap assessment.",
+   "EHS policy development.",
+   "EHS objectives and targets.",
+   "Risk and opportunity assessment.",
+   "Legal and other requirements register.",
+   "Operational control procedures.",
+   "EHS manual development.",
+   "Standard Operating Procedures (SOPs).",
+   "Emergency preparedness procedures.",
+   "Internal audit programs.",
+   "Management review support.",
+   "Corrective action management.",
+   "Certification audit readiness support."
+  ]
+ ],
+ "4.1": [
+  "Fire Safety Audits & Inspections",
+  [
+   "Fire safety compliance audits.",
+   "Fire risk assessments & Fire prevention inspections.",
+   "Fire extinguisher adequacy assessments.",
+   "Fire extinguisher Inspections",
+   "Fire detection and alarm system inspections & Testing",
+   "Fire hydrant system Inspection & Testing",
+   "AMC For fire Protection & Prevention Systems"
+  ]
+ ],
+ "4.2": [
+  "Fire Safety Training",
+  [
+   "Basic Fire Safety Awareness.",
+   "Fire Prevention and Protection.",
+   "Fire Extinguisher Familiarization and Practical Training.",
+   "Emergency Evacuation Procedures.",
+   "Emergency Response Team Training.",
+   "Emergency Mock drills"
+  ]
+ ],
+ "4.3": [
+  "Services",
+  [
+   "Fire Extinguishers Inspection & Maintenance",
+   "Fire Hydrant Inspection, Testing & Maintenance",
+   "Fire Extinguisher Refilling & HPT",
+   "Spare part supplier"
+  ]
+ ],
+ "5.1": [
+  "Machine Safety",
+  [
+   "Machine guarding inspections & Machine risk assessments.",
+   "Emergency stop system assessments.",
+   "Machine operator safety training."
+  ]
+ ],
+ "5.2": [
+  "Electrical Safety",
+  [
+   "Electrical safety audits.",
+   "Electrical hazard identification & risk assessments.",
+   "Earthing and grounding inspection coordination.",
+   "Electrical panel safety assessments.",
+   "Electrical isolation and LOTO procedures.",
+   "Electrical safety training."
+  ]
+ ],
+ "5.3": [
+  "Chemical Safety",
+  [
+   "Chemical inventory development.",
+   "Safety Data Sheet (SDS) management.",
+   "Chemical compatibility assessments.",
+   "Chemical storage inspections.",
+   "Chemical labeling systems.",
+   "Chemical spill response procedures.",
+   "Chemical handling risk assessments.",
+   "Chemical PPE selection guidance.",
+   "Chemical safety training."
+  ]
+ ],
+ "5.4": [
+  "Contractor & Visitor Safety Management",
+  [
+   "Contractor EHS prequalification.",
+   "Contractor safety induction programs.",
+   "Contractor safety audits.",
+   "Contractor risk assessments.",
+   "Permit-to-Work (PTW) system development.",
+   "Contractor performance monitoring.",
+   "Contractor incident investigation support.",
+   "Contractor compliance documentation."
+  ]
+ ],
+ "6": [
+  "",
+  [
+   "General EHS Awareness",
+   "Fire Safety & Prevention",
+   "Emergency Response & Evacuation",
+   "Hazard Identification & Risk Assessment",
+   "PPE Selection and Usage",
+   "Chemical Safety",
+   "Electrical Safety",
+   "Machine Safety",
+   "LOTO Safety",
+   "Working at Height",
+   "Confined Space Safety",
+   "Manual Material Handling",
+   "Incident Investigation",
+   "Waste Management",
+   "EHS Legal Compliance",
+   "ISO 14001 Awareness",
+   "ISO 45001 Awareness",
+   "Contractor Safety",
+   "Ergonomics Awareness",
+   "Safety Leadership"
+  ]
+ ],
+ "7": [
+  "",
+  [
+   "Automotive manufacturing.",
+   "Engineering industries.",
+   "Electronics manufacturing.",
+   "Warehousing & Logistics"
+  ]
+ ]
+}
