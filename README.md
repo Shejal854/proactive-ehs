@@ -15,9 +15,10 @@ Node.js 18+ and MongoDB are required.
 
 ## Deploying to Render and Vercel
 
-Deploy the Express API to Render and the React client to Vercel. The Vercel project
-uses the repository root and the included `vercel.json` builds the client into
-`client/dist` and serves client-side routes through the SPA fallback.
+Deploy the Express API to Render and the React client to Vercel. The Render service
+uses the repository root. For Vercel, set the Root Directory to `client`; its
+`vercel.json` builds into `dist` and serves client-side routes through the SPA
+fallback.
 
 ### Render API
 
@@ -40,9 +41,10 @@ every IP address.
 
 ### Vercel frontend
 
-Import the same GitHub repository as a Vercel project, using the repository root.
-The build command and output directory are configured in `vercel.json`. Add this
-Production environment variable in Vercel:
+Import the same GitHub repository as a Vercel project and set its Root Directory
+to `client`. Use `npm run build` as the build command and `dist` as the output
+directory; these are also configured in `client/vercel.json`. Add this Production
+environment variable in Vercel:
 
 - `VITE_API_URL` — the base URL of the Render service, such as
   `https://your-api.onrender.com` (do not add `/api`).
