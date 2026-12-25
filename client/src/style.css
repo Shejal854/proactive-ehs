@@ -12,7 +12,7 @@ header img{height:52px;display:block}
 nav{display:flex;flex-wrap:wrap;gap:6px 28px;font-size:.92rem}
 nav a{text-decoration:none;display:block;padding:6px 0}nav a.active{color:var(--green);box-shadow:0 2px var(--green)}
 .drop{position:relative;margin:0;border:0;border-radius:0;background:transparent;box-shadow:none}
-.drop>summary{cursor:pointer;list-style:none;padding:6px 0;color:inherit;font-size:inherit;font-weight:inherit}
+.drop>summary{cursor:pointer;list-style:none;padding:6px 0;color:inherit;font-size:inherit;font-weight:600}
 .drop>summary::-webkit-details-marker{display:none}
 .drop-caret{display:inline-block;width:7px;height:7px;margin:0 0 3px 5px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .18s ease}
 .drop:hover .drop-caret,.drop[open] .drop-caret{transform:translateY(3px) rotate(225deg)}
