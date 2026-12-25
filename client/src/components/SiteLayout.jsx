@@ -12,15 +12,16 @@ export default function SiteLayout({ children }) {
         <nav>
           <NavLink to="/" end>Home</NavLink>
           <NavLink to="/about">About Us</NavLink>
-          <div className="drop">
-            <NavLink to="/services">Services ▾</NavLink>
+          <details key={pathname} className="drop">
+            <summary>Services <span className="drop-caret" aria-hidden="true" /></summary>
             <div>
+              <Link to="/services">All Services</Link>
               {services.map(service => (
                 <Link key={service.slug} to={`/${service.slug}`}>{service.name}</Link>
               ))}
               <Link to="/chemicals">Supplier of</Link>
             </div>
-          </div>
+          </details>
           <NavLink to="/industries">Industries</NavLink>
           <NavLink to="/contact">Contact</NavLink>
         </nav>
